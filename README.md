@@ -6,7 +6,7 @@ Built with Vue 3, TypeScript, Vite, Tailwind CSS 4 and daisyUI.
 
 ## Setup
 
-You need Node.js `^20.19.0` or `>=22.12.0` (see `engines` in `package.json`).
+You need Node.js `^20.19.0`, `^22.13.0` or `>=24` (see `engines` in `package.json`).
 
 ```sh
 git clone https://github.com/anvilation/anvilation.github.io.git
