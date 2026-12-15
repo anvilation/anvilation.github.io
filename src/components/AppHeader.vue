@@ -18,7 +18,7 @@ function tracky(event: string, type: string) {
           <a
             href="https://www.linkedin.com/in/mbarben/"
             aria-label="Linkedin"
-            target="blank"
+            target="_blank"
             @click="tracky('linkedin', 'clickthrough')"
           >
             <v-icon name="bi-linkedin" scale="1.5" />
@@ -28,7 +28,7 @@ function tracky(event: string, type: string) {
           <a
             href="https://anvilation.github.io/"
             aria-label="GitHub"
-            target="blank"
+            target="_blank"
             @click="tracky('github', 'clickthrough')"
           >
             <v-icon name="bi-github" scale="1.5" />
@@ -38,7 +38,7 @@ function tracky(event: string, type: string) {
           <a
             href="https://medium.com/@mbarben/"
             aria-label="Medium"
-            target="blank"
+            target="_blank"
             @click="tracky('medium', 'clickthrough')"
           >
             <v-icon name="fa-medium-m" scale="1.5" />
@@ -48,7 +48,7 @@ function tracky(event: string, type: string) {
           <a
             href="https://www.instagram.com/anvil8tor/"
             aria-label="Instagram"
-            target="blank"
+            target="_blank"
             @click="tracky('instagram', 'clickthrough')"
           >
             <v-icon name="bi-instagram" scale="1.5" />
@@ -58,7 +58,7 @@ function tracky(event: string, type: string) {
           <a
             href="https://bsky.app/profile/whiteanvil.bsky.social"
             aria-label="BlueSky"
-            target="blank"
+            target="_blank"
             @click="tracky('bluesky', 'clickthrough')"
           >
             <svg fill="none" viewBox="0 0 64 57" width="28" style="width: 28px; height: 24.9375px">
