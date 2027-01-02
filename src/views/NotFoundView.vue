@@ -9,8 +9,9 @@ import AngryUnicorn from '@/components/AngryUnicorn.vue'
         <AngryUnicorn />
         <h1 class="mb-5 text-5xl font-bold">404</h1>
         <p class="mb-5">
-          The page you are looking for. Please check URL in address bar and try again.
+          We couldn’t find that page. Check the address for typos, or head back to the home page.
         </p>
+        <RouterLink to="/" class="btn">Go to the home page</RouterLink>
       </div>
     </div>
   </main>
