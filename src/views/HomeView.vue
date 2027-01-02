@@ -64,9 +64,9 @@
             </g>
           </g>
         </svg>
-        <h1 class="mb-5 text-5xl font-bold">Hi Im Matthew</h1>
+        <h1 class="mb-5 text-5xl font-bold">Hi, I’m Matthew</h1>
         <p class="mb-5">
-          Information Management Consultant, Developer, and part time eater of cheese
+          Information Management Consultant, Developer, and part-time eater of cheese
         </p>
       </div>
     </div>
